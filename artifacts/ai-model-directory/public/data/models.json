@@ -305,7 +305,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-06-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -343,7 +343,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-09-01",
     "notes": "Auto-discovered model. Needs verification."
@@ -381,7 +381,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.841Z",
     "source_url": null,
     "last_updated": "2026-11-10",
     "notes": "Auto-discovered model. Needs verification."
@@ -419,7 +419,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -457,7 +457,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.841Z",
     "source_url": null,
     "last_updated": "2026-10-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -573,7 +573,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -611,7 +611,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -649,7 +649,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-04-16",
     "notes": "Auto-discovered model. Needs verification."
@@ -687,7 +687,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-05-28",
     "notes": "Auto-discovered model. Needs verification."
@@ -725,7 +725,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-07-24",
     "notes": "Auto-discovered model. Needs verification."
@@ -763,9 +763,47 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.841Z",
     "source_url": null,
     "last_updated": "2026-09-22",
+    "notes": "Auto-discovered model. Needs verification."
+  },
+  {
+    "id": "claude-opus-5-6",
+    "model_id": "claude-opus-5-6",
+    "model_name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "specialty": "Unverified",
+    "context_window": null,
+    "data_quality": "unknown",
+    "is_new": true,
+    "pricing": {
+      "type": "unknown",
+      "input_price_per_1m_tokens": null,
+      "output_price_per_1m_tokens": null,
+      "note": "Not yet verified"
+    },
+    "rate_limits": {
+      "type": "unknown",
+      "rpm": null,
+      "tpm": null,
+      "rpd": null,
+      "note": "Not publicly defined"
+    },
+    "capabilities": {
+      "text": false,
+      "vision": false,
+      "audio": false,
+      "code": false,
+      "function_calling": false,
+      "reasoning_level": "unknown"
+    },
+    "availability": "api",
+    "best_for": null,
+    "reasoning_level": "unknown",
+    "last_verified": "2026-12-22T01:45:57.841Z",
+    "source_url": null,
+    "last_updated": "2026-12-22",
     "notes": "Auto-discovered model. Needs verification."
   },
   {
@@ -878,7 +916,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -916,7 +954,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.842Z",
     "source_url": null,
     "last_updated": "2026-06-30",
     "notes": "Auto-discovered model. Needs verification."
@@ -954,9 +992,47 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.493Z",
+    "last_verified": "2026-12-22T01:45:57.841Z",
     "source_url": null,
     "last_updated": "2026-09-28",
+    "notes": "Auto-discovered model. Needs verification."
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "model_id": "claude-sonnet-5-6",
+    "model_name": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "specialty": "Unverified",
+    "context_window": null,
+    "data_quality": "unknown",
+    "is_new": true,
+    "pricing": {
+      "type": "unknown",
+      "input_price_per_1m_tokens": null,
+      "output_price_per_1m_tokens": null,
+      "note": "Not yet verified"
+    },
+    "rate_limits": {
+      "type": "unknown",
+      "rpm": null,
+      "tpm": null,
+      "rpd": null,
+      "note": "Not publicly defined"
+    },
+    "capabilities": {
+      "text": false,
+      "vision": false,
+      "audio": false,
+      "code": false,
+      "function_calling": false,
+      "reasoning_level": "unknown"
+    },
+    "availability": "api",
+    "best_for": null,
+    "reasoning_level": "unknown",
+    "last_verified": "2026-12-22T01:45:57.841Z",
+    "source_url": null,
+    "last_updated": "2026-12-22",
     "notes": "Auto-discovered model. Needs verification."
   },
   {
@@ -1147,7 +1223,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-05-20",
     "notes": "Auto-discovered model. Needs verification."
@@ -1185,7 +1261,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-09-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -1223,7 +1299,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-04-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -1261,7 +1337,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-04-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -1606,7 +1682,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1646,7 +1722,7 @@
     "notes": "Fast with thinking mode and 1M token context",
     "data_quality": "estimated",
     "availability": "api",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "is_new": false,
     "reviews": []
   },
@@ -1683,7 +1759,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.490Z",
+    "last_verified": "2026-12-22T01:45:57.838Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1721,7 +1797,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.490Z",
+    "last_verified": "2026-12-22T01:45:57.838Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1759,7 +1835,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.838Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1797,7 +1873,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.482Z",
+    "last_verified": "2026-12-22T01:45:57.828Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1835,7 +1911,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1875,7 +1951,7 @@
     "notes": "Google's most capable model with 1M token context",
     "data_quality": "estimated",
     "availability": "api",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "is_new": false,
     "reviews": []
   },
@@ -1912,7 +1988,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.482Z",
+    "last_verified": "2026-12-22T01:45:57.828Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -1950,7 +2026,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -2140,7 +2216,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.484Z",
+    "last_verified": "2026-12-22T01:45:57.830Z",
     "source_url": null,
     "last_updated": "2026-05-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -2216,7 +2292,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.484Z",
+    "last_verified": "2026-12-22T01:45:57.830Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -2292,7 +2368,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.838Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -2330,7 +2406,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.488Z",
+    "last_verified": "2026-12-22T01:45:57.835Z",
     "source_url": null,
     "last_updated": "2026-04-15",
     "notes": "Auto-discovered model. Needs verification."
@@ -2406,7 +2482,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -2482,7 +2558,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.484Z",
+    "last_verified": "2026-12-22T01:45:57.830Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -2520,7 +2596,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.485Z",
+    "last_verified": "2026-12-22T01:45:57.831Z",
     "source_url": null,
     "last_updated": "2026-05-19",
     "notes": "Auto-discovered model. Needs verification."
@@ -2558,7 +2634,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.485Z",
+    "last_verified": "2026-12-22T01:45:57.831Z",
     "source_url": null,
     "last_updated": "2026-07-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -2596,7 +2672,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.840Z",
     "source_url": null,
     "last_updated": "2026-06-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -2634,7 +2710,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.486Z",
+    "last_verified": "2026-12-22T01:45:57.832Z",
     "source_url": null,
     "last_updated": "2026-08-26",
     "notes": "Auto-discovered model. Needs verification."
@@ -2672,7 +2748,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.490Z",
+    "last_verified": "2026-12-22T01:45:57.837Z",
     "source_url": null,
     "last_updated": "2026-08-26",
     "notes": "Auto-discovered model. Needs verification."
@@ -2710,7 +2786,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.486Z",
+    "last_verified": "2026-12-22T01:45:57.832Z",
     "source_url": null,
     "last_updated": "2026-07-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -2748,7 +2824,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.486Z",
+    "last_verified": "2026-12-22T01:45:57.832Z",
     "source_url": null,
     "last_updated": "2026-08-13",
     "notes": "Auto-discovered model. Needs verification."
@@ -2786,7 +2862,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.486Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-09-02",
     "notes": "Auto-discovered model. Needs verification."
@@ -2824,7 +2900,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.488Z",
+    "last_verified": "2026-12-22T01:45:57.835Z",
     "source_url": null,
     "last_updated": "2026-09-23",
     "notes": "Auto-discovered model. Needs verification."
@@ -2862,7 +2938,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.488Z",
+    "last_verified": "2026-12-22T01:45:57.835Z",
     "source_url": null,
     "last_updated": "2026-09-23",
     "notes": "Auto-discovered model. Needs verification."
@@ -2900,7 +2976,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.838Z",
     "source_url": null,
     "last_updated": "2026-09-15",
     "notes": "Auto-discovered model. Needs verification."
@@ -2938,7 +3014,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.838Z",
     "source_url": null,
     "last_updated": "2026-09-15",
     "notes": "Auto-discovered model. Needs verification."
@@ -2976,7 +3052,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-10-13",
     "notes": "Auto-discovered model. Needs verification."
@@ -3014,7 +3090,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-11-11",
     "notes": "Auto-discovered model. Needs verification."
@@ -3052,7 +3128,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-12-18",
     "notes": "Auto-discovered model. Needs verification."
@@ -3090,7 +3166,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-11-13",
     "notes": "Auto-discovered model. Needs verification."
@@ -3128,7 +3204,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.839Z",
     "source_url": null,
     "last_updated": "2026-12-03",
     "notes": "Auto-discovered model. Needs verification."
@@ -3166,7 +3242,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.840Z",
     "source_url": null,
     "last_updated": "2026-12-03",
     "notes": "Auto-discovered model. Needs verification."
@@ -3204,7 +3280,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-11-19",
     "notes": "Auto-discovered model. Needs verification."
@@ -3242,7 +3318,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.840Z",
     "source_url": null,
     "last_updated": "2026-11-12",
     "notes": "Auto-discovered model. Needs verification."
@@ -3280,7 +3356,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.840Z",
     "source_url": null,
     "last_updated": "2026-12-16",
     "notes": "Auto-discovered model. Needs verification."
@@ -3318,7 +3394,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -3356,7 +3432,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.490Z",
+    "last_verified": "2026-12-22T01:45:57.837Z",
     "source_url": null,
     "last_updated": "2026-04-22",
     "notes": "Auto-discovered model. Needs verification."
@@ -3394,7 +3470,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.490Z",
+    "last_verified": "2026-12-22T01:45:57.837Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -3432,7 +3508,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.828Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -3470,7 +3546,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.828Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -3508,7 +3584,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.833Z",
     "source_url": null,
     "last_updated": "2026-12-18",
     "notes": "Auto-discovered model. Needs verification."
@@ -3546,7 +3622,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.839Z",
     "source_url": null,
     "last_updated": "2026-12-17",
     "notes": "Auto-discovered model. Needs verification."
@@ -3584,7 +3660,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.491Z",
+    "last_verified": "2026-12-22T01:45:57.839Z",
     "source_url": null,
     "last_updated": "2026-12-17",
     "notes": "Auto-discovered model. Needs verification."
@@ -3622,7 +3698,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.486Z",
+    "last_verified": "2026-12-22T01:45:57.832Z",
     "source_url": null,
     "last_updated": "2026-08-28",
     "notes": "Auto-discovered model. Needs verification."
@@ -3660,7 +3736,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.486Z",
+    "last_verified": "2026-12-22T01:45:57.832Z",
     "source_url": null,
     "last_updated": "2026-11-06",
     "notes": "Auto-discovered model. Needs verification."
@@ -3698,7 +3774,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.485Z",
+    "last_verified": "2026-12-22T01:45:57.832Z",
     "source_url": null,
     "last_updated": "2026-06-30",
     "notes": "Auto-discovered model. Needs verification."
@@ -3736,7 +3812,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -3850,7 +3926,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.835Z",
     "source_url": null,
     "last_updated": "2026-07-30",
     "notes": "Auto-discovered model. Needs verification."
@@ -3888,7 +3964,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.839Z",
     "source_url": null,
     "last_updated": "2026-07-30",
     "notes": "Auto-discovered model. Needs verification."
@@ -3926,7 +4002,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.489Z",
+    "last_verified": "2026-12-22T01:45:57.836Z",
     "source_url": null,
     "last_updated": "2026-12-11",
     "notes": "Auto-discovered model. Needs verification."
@@ -3964,7 +4040,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.840Z",
     "source_url": null,
     "last_updated": "2026-12-11",
     "notes": "Auto-discovered model. Needs verification."
@@ -4278,7 +4354,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.828Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4316,7 +4392,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.828Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4354,7 +4430,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.492Z",
+    "last_verified": "2026-12-22T01:45:57.839Z",
     "source_url": null,
     "last_updated": "2026-11-20",
     "notes": "Auto-discovered model. Needs verification."
@@ -4506,7 +4582,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.487Z",
+    "last_verified": "2026-12-22T01:45:57.834Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4582,7 +4658,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.488Z",
+    "last_verified": "2026-12-22T01:45:57.834Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4658,7 +4734,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.488Z",
+    "last_verified": "2026-12-22T01:45:57.834Z",
     "source_url": null,
     "last_updated": "2026-09-03",
     "notes": "Auto-discovered model. Needs verification."
@@ -4696,7 +4772,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.488Z",
+    "last_verified": "2026-12-22T01:45:57.835Z",
     "source_url": null,
     "last_updated": "2026-12-16",
     "notes": "Auto-discovered model. Needs verification."
@@ -4772,7 +4848,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.490Z",
+    "last_verified": "2026-12-22T01:45:57.837Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4810,7 +4886,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.483Z",
+    "last_verified": "2026-12-22T01:45:57.829Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4848,7 +4924,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.484Z",
+    "last_verified": "2026-12-22T01:45:57.830Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -4886,7 +4962,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.484Z",
+    "last_verified": "2026-12-22T01:45:57.831Z",
     "source_url": null,
     "last_updated": "2026-07-01",
     "notes": "Auto-discovered model. Needs verification."
@@ -4924,7 +5000,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.485Z",
+    "last_verified": "2026-12-22T01:45:57.831Z",
     "source_url": null,
     "last_updated": "2026-10-06",
     "notes": "Auto-discovered model. Needs verification."
@@ -4962,7 +5038,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.485Z",
+    "last_verified": "2026-12-22T01:45:57.831Z",
     "source_url": null,
     "last_updated": "2026-12-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -5000,7 +5076,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.484Z",
+    "last_verified": "2026-12-22T01:45:57.830Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -5863,7 +5939,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.466Z",
+    "last_verified": "2026-12-22T01:45:57.794Z",
     "source_url": null,
     "last_updated": "2026-05-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -6320,7 +6396,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.475Z",
+    "last_verified": "2026-12-22T01:45:57.826Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs manual verification.",
@@ -6359,7 +6435,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.471Z",
+    "last_verified": "2026-12-22T01:45:57.803Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -6397,7 +6473,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.458Z",
+    "last_verified": "2026-12-22T01:45:57.809Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -6435,7 +6511,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.471Z",
+    "last_verified": "2026-12-22T01:45:57.803Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -6551,7 +6627,7 @@
     "notes": "OpenAI's flagship multimodal model",
     "data_quality": "estimated",
     "availability": "api",
-    "last_verified": "2026-12-20T22:42:15.480Z",
+    "last_verified": "2026-12-22T01:45:57.806Z",
     "is_new": false,
     "reviews": []
   },
@@ -6590,7 +6666,7 @@
     "notes": "Most affordable OpenAI model with vision",
     "data_quality": "estimated",
     "availability": "api",
-    "last_verified": "2026-12-20T22:42:15.458Z",
+    "last_verified": "2026-12-22T01:45:57.810Z",
     "is_new": false,
     "reviews": []
   },
@@ -6665,7 +6741,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.475Z",
+    "last_verified": "2026-12-22T01:45:57.825Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -6703,7 +6779,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.461Z",
+    "last_verified": "2026-12-22T01:45:57.813Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -6855,7 +6931,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.471Z",
+    "last_verified": "2026-12-22T01:45:57.802Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7045,7 +7121,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.480Z",
+    "last_verified": "2026-12-22T01:45:57.806Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7083,7 +7159,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.466Z",
+    "last_verified": "2026-12-22T01:45:57.797Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7121,7 +7197,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.465Z",
+    "last_verified": "2026-12-22T01:45:57.792Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7159,7 +7235,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.474Z",
+    "last_verified": "2026-12-22T01:45:57.824Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7197,7 +7273,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.471Z",
+    "last_verified": "2026-12-22T01:45:57.801Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7235,7 +7311,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.480Z",
+    "last_verified": "2026-12-22T01:45:57.807Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7349,7 +7425,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.472Z",
+    "last_verified": "2026-12-22T01:45:57.802Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7387,7 +7463,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.477Z",
+    "last_verified": "2026-12-22T01:45:57.820Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7805,7 +7881,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.462Z",
+    "last_verified": "2026-12-22T01:45:57.815Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7843,7 +7919,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.482Z",
+    "last_verified": "2026-12-22T01:45:57.808Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7881,7 +7957,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.463Z",
+    "last_verified": "2026-12-22T01:45:57.815Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -7919,7 +7995,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.477Z",
+    "last_verified": "2026-12-22T01:45:57.821Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8109,7 +8185,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.471Z",
+    "last_verified": "2026-12-22T01:45:57.802Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8147,7 +8223,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.456Z",
+    "last_verified": "2026-12-22T01:45:57.810Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8261,7 +8337,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.464Z",
+    "last_verified": "2026-12-22T01:45:57.816Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8299,7 +8375,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.466Z",
+    "last_verified": "2026-12-22T01:45:57.799Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8375,7 +8451,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.481Z",
+    "last_verified": "2026-12-22T01:45:57.807Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8413,7 +8489,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.477Z",
+    "last_verified": "2026-12-22T01:45:57.821Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8451,7 +8527,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.469Z",
+    "last_verified": "2026-12-22T01:45:57.818Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8489,7 +8565,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.464Z",
+    "last_verified": "2026-12-22T01:45:57.812Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8527,7 +8603,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.473Z",
+    "last_verified": "2026-12-22T01:45:57.823Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8565,7 +8641,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.481Z",
+    "last_verified": "2026-12-22T01:45:57.807Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8603,7 +8679,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.472Z",
+    "last_verified": "2026-12-22T01:45:57.803Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8641,7 +8717,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.474Z",
+    "last_verified": "2026-12-22T01:45:57.824Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8679,7 +8755,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.467Z",
+    "last_verified": "2026-12-22T01:45:57.797Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -8717,7 +8793,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.475Z",
+    "last_verified": "2026-12-22T01:45:57.826Z",
     "source_url": null,
     "last_updated": "2026-04-24",
     "notes": "Auto-discovered model. Needs verification."
@@ -8755,7 +8831,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.463Z",
+    "last_verified": "2026-12-22T01:45:57.815Z",
     "source_url": null,
     "last_updated": "2026-04-24",
     "notes": "Auto-discovered model. Needs verification."
@@ -8793,7 +8869,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.466Z",
+    "last_verified": "2026-12-22T01:45:57.794Z",
     "source_url": null,
     "last_updated": "2026-04-24",
     "notes": "Auto-discovered model. Needs verification."
@@ -8831,7 +8907,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.467Z",
+    "last_verified": "2026-12-22T01:45:57.798Z",
     "source_url": null,
     "last_updated": "2026-04-24",
     "notes": "Auto-discovered model. Needs verification."
@@ -8869,7 +8945,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.470Z",
+    "last_verified": "2026-12-22T01:45:57.819Z",
     "source_url": null,
     "last_updated": "2026-07-10",
     "notes": "Auto-discovered model. Needs verification."
@@ -8907,7 +8983,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.467Z",
+    "last_verified": "2026-12-22T01:45:57.799Z",
     "source_url": null,
     "last_updated": "2026-07-10",
     "notes": "Auto-discovered model. Needs verification."
@@ -8945,7 +9021,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.478Z",
+    "last_verified": "2026-12-22T01:45:57.822Z",
     "source_url": null,
     "last_updated": "2026-07-10",
     "notes": "Auto-discovered model. Needs verification."
@@ -8983,7 +9059,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.478Z",
+    "last_verified": "2026-12-22T01:45:57.822Z",
     "source_url": null,
     "last_updated": "2026-09-04",
     "notes": "Auto-discovered model. Needs verification."
@@ -9021,7 +9097,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.460Z",
+    "last_verified": "2026-12-22T01:45:57.812Z",
     "source_url": null,
     "last_updated": "2026-11-25",
     "notes": "Auto-discovered model. Needs verification."
@@ -9059,7 +9135,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.459Z",
+    "last_verified": "2026-12-22T01:45:57.811Z",
     "source_url": null,
     "last_updated": "2026-09-22",
     "notes": "Auto-discovered model. Needs verification."
@@ -9097,7 +9173,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.482Z",
+    "last_verified": "2026-12-22T01:45:57.809Z",
     "source_url": null,
     "last_updated": "2026-12-12",
     "notes": "Auto-discovered model. Needs verification."
@@ -9135,7 +9211,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.476Z",
+    "last_verified": "2026-12-22T01:45:57.826Z",
     "source_url": null,
     "last_updated": "2026-09-22",
     "notes": "Auto-discovered model. Needs verification."
@@ -9173,7 +9249,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.472Z",
+    "last_verified": "2026-12-22T01:45:57.804Z",
     "source_url": null,
     "last_updated": "2026-09-29",
     "notes": "Auto-discovered model. Needs verification."
@@ -9211,7 +9287,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.479Z",
+    "last_verified": "2026-12-22T01:45:57.823Z",
     "source_url": null,
     "last_updated": "2026-11-25",
     "notes": "Auto-discovered model. Needs verification."
@@ -9249,7 +9325,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.479Z",
+    "last_verified": "2026-12-22T01:45:57.822Z",
     "source_url": null,
     "last_updated": "2026-10-26",
     "notes": "Auto-discovered model. Needs verification."
@@ -9287,7 +9363,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.482Z",
+    "last_verified": "2026-12-22T01:45:57.809Z",
     "source_url": null,
     "last_updated": "2026-12-12",
     "notes": "Auto-discovered model. Needs verification."
@@ -9325,7 +9401,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.468Z",
+    "last_verified": "2026-12-22T01:45:57.800Z",
     "source_url": null,
     "last_updated": "2026-11-18",
     "notes": "Auto-discovered model. Needs verification."
@@ -9363,7 +9439,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.468Z",
+    "last_verified": "2026-12-22T01:45:57.801Z",
     "source_url": null,
     "last_updated": "2026-11-25",
     "notes": "Auto-discovered model. Needs verification."
@@ -9401,7 +9477,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.479Z",
+    "last_verified": "2026-12-22T01:45:57.823Z",
     "source_url": null,
     "last_updated": "2026-11-18",
     "notes": "Auto-discovered model. Needs verification."
@@ -9439,7 +9515,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.473Z",
+    "last_verified": "2026-12-22T01:45:57.805Z",
     "source_url": null,
     "last_updated": "2026-11-25",
     "notes": "Auto-discovered model. Needs verification."
@@ -9477,7 +9553,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.473Z",
+    "last_verified": "2026-12-22T01:45:57.805Z",
     "source_url": null,
     "last_updated": "2026-12-12",
     "notes": "Auto-discovered model. Needs verification."
@@ -9515,7 +9591,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.476Z",
+    "last_verified": "2026-12-22T01:45:57.827Z",
     "source_url": null,
     "last_updated": "2026-12-12",
     "notes": "Auto-discovered model. Needs verification."
@@ -9553,7 +9629,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.481Z",
+    "last_verified": "2026-12-22T01:45:57.807Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -9591,7 +9667,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.478Z",
+    "last_verified": "2026-12-22T01:45:57.821Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -9629,7 +9705,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.466Z",
+    "last_verified": "2026-12-22T01:45:57.796Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -9667,7 +9743,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.470Z",
+    "last_verified": "2026-12-22T01:45:57.801Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -9743,7 +9819,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.481Z",
+    "last_verified": "2026-12-22T01:45:57.808Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -9895,7 +9971,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.473Z",
+    "last_verified": "2026-12-22T01:45:57.824Z",
     "source_url": null,
     "last_updated": "2026-04-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -9933,7 +10009,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.480Z",
+    "last_verified": "2026-12-22T01:45:57.806Z",
     "source_url": null,
     "last_updated": "2026-04-21",
     "notes": "Auto-discovered model. Needs verification."
@@ -9971,7 +10047,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.472Z",
+    "last_verified": "2026-12-22T01:45:57.804Z",
     "source_url": null,
     "last_updated": "2026-09-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -10009,7 +10085,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.459Z",
+    "last_verified": "2026-12-22T01:45:57.811Z",
     "source_url": null,
     "last_updated": "2026-09-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -10047,7 +10123,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.458Z",
+    "last_verified": "2026-12-22T01:45:57.810Z",
     "source_url": null,
     "last_updated": "2026-09-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -10085,7 +10161,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.470Z",
+    "last_verified": "2026-12-22T01:45:57.819Z",
     "source_url": null,
     "last_updated": "2026-09-09",
     "notes": "Auto-discovered model. Needs verification."
@@ -10123,7 +10199,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.470Z",
+    "last_verified": "2026-12-22T01:45:57.819Z",
     "source_url": null,
     "last_updated": "2026-11-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10161,7 +10237,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.465Z",
+    "last_verified": "2026-12-22T01:45:57.817Z",
     "source_url": null,
     "last_updated": "2026-11-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10199,7 +10275,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.464Z",
+    "last_verified": "2026-12-22T01:45:57.816Z",
     "source_url": null,
     "last_updated": "2026-09-10",
     "notes": "Auto-discovered model. Needs verification."
@@ -10237,7 +10313,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.476Z",
+    "last_verified": "2026-12-22T01:45:57.827Z",
     "source_url": null,
     "last_updated": "2026-11-20",
     "notes": "Auto-discovered model. Needs verification."
@@ -10275,7 +10351,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.476Z",
+    "last_verified": "2026-12-22T01:45:57.827Z",
     "source_url": null,
     "last_updated": "2026-12-18",
     "notes": "Auto-discovered model. Needs verification."
@@ -10313,7 +10389,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.469Z",
+    "last_verified": "2026-12-22T01:45:57.818Z",
     "source_url": null,
     "last_updated": "2026-07-28",
     "notes": "Auto-discovered model. Needs verification."
@@ -10351,7 +10427,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.461Z",
+    "last_verified": "2026-12-22T01:45:57.814Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10389,7 +10465,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.462Z",
+    "last_verified": "2026-12-22T01:45:57.814Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10427,7 +10503,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.462Z",
+    "last_verified": "2026-12-22T01:45:57.814Z",
     "source_url": null,
     "last_updated": "2026-05-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -10465,7 +10541,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.475Z",
+    "last_verified": "2026-12-22T01:45:57.825Z",
     "source_url": null,
     "last_updated": "2026-07-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -10503,7 +10579,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.468Z",
+    "last_verified": "2026-12-22T01:45:57.817Z",
     "source_url": null,
     "last_updated": "2026-07-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -10541,7 +10617,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.469Z",
+    "last_verified": "2026-12-22T01:45:57.818Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10579,7 +10655,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.477Z",
+    "last_verified": "2026-12-22T01:45:57.820Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10655,7 +10731,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.474Z",
+    "last_verified": "2026-12-22T01:45:57.824Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -10693,7 +10769,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.467Z",
+    "last_verified": "2026-12-22T01:45:57.795Z",
     "source_url": null,
     "last_updated": "2026-05-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -10731,7 +10807,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.464Z",
+    "last_verified": "2026-12-22T01:45:57.816Z",
     "source_url": null,
     "last_updated": "2026-05-07",
     "notes": "Auto-discovered model. Needs verification."
@@ -10769,7 +10845,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.481Z",
+    "last_verified": "2026-12-22T01:45:57.808Z",
     "source_url": null,
     "last_updated": "2026-07-28",
     "notes": "Auto-discovered model. Needs verification."
@@ -11154,7 +11230,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.469Z",
+    "last_verified": "2026-12-22T01:45:57.817Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11192,7 +11268,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.461Z",
+    "last_verified": "2026-12-22T01:45:57.812Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11306,7 +11382,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.476Z",
+    "last_verified": "2026-12-22T01:45:57.826Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11344,7 +11420,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.478Z",
+    "last_verified": "2026-12-22T01:45:57.821Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11382,7 +11458,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.474Z",
+    "last_verified": "2026-12-22T01:45:57.825Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11420,7 +11496,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.469Z",
+    "last_verified": "2026-12-22T01:45:57.817Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11458,7 +11534,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.465Z",
+    "last_verified": "2026-12-22T01:45:57.798Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11496,7 +11572,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.462Z",
+    "last_verified": "2026-12-22T01:45:57.813Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11534,7 +11610,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.477Z",
+    "last_verified": "2026-12-22T01:45:57.820Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
@@ -11572,7 +11648,7 @@
     "availability": "api",
     "best_for": null,
     "reasoning_level": "unknown",
-    "last_verified": "2026-12-20T22:42:15.463Z",
+    "last_verified": "2026-12-22T01:45:57.815Z",
     "source_url": null,
     "last_updated": "2026-04-05",
     "notes": "Auto-discovered model. Needs verification."
